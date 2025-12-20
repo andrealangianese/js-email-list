@@ -12,4 +12,7 @@ axios.get(endPoint)
         // vediamo cosa stampa in console
         console.log(response, result)
         //response stamperà la mail in questo caso e result stamperà status:200 (tutto ok)
+
+        //stampiamo il risultato in pagina
+        myOutput.innerText =result.response
     })
