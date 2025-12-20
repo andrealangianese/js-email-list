@@ -1,0 +1,15 @@
+//setup
+
+const myOutput = document.getElementById("output"); 
+const endPoint = "https://flynn.boolean.careers/exercises/api/random/mail";
+
+//gestione della chiamata con axios
+
+axios.get(endPoint)
+    .then(response => {
+        //codice da eseguire in caso di successo
+        const result = response.data;
+        // vediamo cosa stampa in console
+        console.log(response, result)
+        //response stamperà la mail in questo caso e result stamperà status:200 (tutto ok)
+    })
